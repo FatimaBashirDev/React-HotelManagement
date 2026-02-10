@@ -1,0 +1,18 @@
+ pt-[5rem] px-3
+ text-[#fd8f5f] orange
+ <FaHeart className='text-[2rem]  lg:text-[1rem]' />
+ bg-[#fbf9ff]
+ border-[#f0e9ff]
+ text-[#a85432] brown
+ text-[#391f14] dark brown
+ text-[#fff7f3] pink
+ text-[#8f9195] grey icon
+ text-[#fd8f5f] orange
+ text-[#8a8a8a] grey
+ text-[#212529] grey omeka
+ text-[#fd8f5f] orange
+ 304 × 254 px
+gap-6
+px-[10rem]
+h2:font-serif text-xl text-[1.5rem]
+p:'font-sans font-light text-sm md:text-base'
